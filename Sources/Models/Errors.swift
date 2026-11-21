@@ -49,8 +49,8 @@ public enum DeveloperPortalError: Error, LocalizedError, Sendable {
         case .invalidCertificateRequest(let cause):             return "证书请求无效：\(cause)"
         case .certificateDoesNotExist(let serial):              return "此团队中没有序列号为“\(serial)”的证书。"
         case .invalidAppIDName(let name):                       return "App ID 名称包含无效字符：“\(name)”"
-        case .invalidBundleIdentifier(let bundleID):            return "Bundle 标识符无效：“\(bundleID)”"
-        case .bundleIdentifierUnavailable(let cause):           return "Bundle 标识符不可用：\(cause)"
+        case .invalidBundleIdentifier(let bundleID):            return "Bundle ID 无效：“\(bundleID)”"
+        case .bundleIdentifierUnavailable(let cause):           return "Bundle ID 不可用：\(cause)"
         case .appIDDoesNotExist(let id):                        return "此团队中没有标识符为“\(id)”的 App ID。"
         case .maximumAppIDLimitReached(let cause):              return "已达 App ID 数量上限：\(cause)"
         case .invalidAppGroup(let group):                       return "提供的 App 小组无效：“\(group)”"
@@ -108,7 +108,7 @@ public enum SignerError: Error, LocalizedError, Sendable {
         case .invalidApp(let cause):                            return "应用无效：\(cause)"
         case .missingAppBundle(let path):                       return "提供的路径中不包含应用包：\(path)"
         case .missingInfoPlist(let path):                       return "提供的应用缺少 Info.plist：\(path)"
-        case .missingProvisioningProfile(let bundleIdentifier): return "找不到与 Bundle 标识符“\(bundleIdentifier)”匹配的描述文件。"
+        case .missingProvisioningProfile(let bundleIdentifier): return "找不到与 Bundle ID“\(bundleIdentifier)”匹配的描述文件。"
         }
     }
 }
